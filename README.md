@@ -52,8 +52,7 @@ Finally, the model is tested across different historical dates to evaluate its p
 4. The required datasets are automatically imported from this GitHub repository.
 5. The notebook produces optimal hedging proportions, transaction-cost sensitivity analyses, benchmark comparisons , Monte Carlo simulations and historical backtesting.
 
-The Google Colab notebook is available [here](./FX_Hedging_Optimization.ipynb)
-
+The .ipynb is available [here](./FX_Hedging_Optimization.ipynb)
 
 Click below to open the project directly in Google Colab:
 
