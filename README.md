@@ -52,8 +52,9 @@ Finally, the model is tested across different historical dates to evaluate its p
 4. The required datasets are automatically imported from this GitHub repository.
 5. The notebook produces optimal hedging proportions, transaction-cost sensitivity analyses, benchmark comparisons , Monte Carlo simulations and historical backtesting.
 
-## References
+## Project Report
 
+For a detailed discussion on the project, as well as academic references, please consult the [final report](./Projet_Final_Rapport_Final_IFT6512.pdf).
 
 
 
