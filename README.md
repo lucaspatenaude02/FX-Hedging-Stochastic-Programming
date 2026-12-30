@@ -58,9 +58,16 @@ Click below to open the project directly in Google Colab:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lucaspatenaude02/FX-Hedging-Stochastic-Programming/blob/main/FX_Hedging_Optimization.ipynb)
 
+
 ## Project Report
 
 For a detailed discussion on the project, as well as academic references, please consult the [final report](./Projet_Final_Rapport_Final_IFT6512.pdf).
+
+## Figures and Tables
+- Figures 1 and 2 are in the "Resolution using Clarabel, an interior point solver for conic programs" section in the notebook.
+- Figure 3 is in the "Monte Carlo Simulation" section in the notebook.
+- Figure 4 is in the "CVaR Optimization" section in the notebook.
+- Table 1 is in the "Historical Backtesting" section in the notebook.
 
 
 
